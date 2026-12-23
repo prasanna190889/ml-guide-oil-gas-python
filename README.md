@@ -2,7 +2,7 @@
 
 My worked notebooks from a self-study programme in machine learning, completed in 2026 alongside my PhD. I rebuilt each model from the book *Machine Learning Guide for Oil and Gas Using Python* by Hoss Belyadi and Alireza Haghighat (Elsevier, 2021). Along the way I added comments on what each step does and why.
 
-I am building towards machine learning for energy systems, in particular planning and operating battery storage on distribution grids. These notebooks are the foundation of that work.
+I am building towards machine learning for energy systems. These notebooks are the foundation of that work.
 
 ## Contents
 
