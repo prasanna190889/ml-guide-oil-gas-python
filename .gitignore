@@ -1,0 +1,5 @@
+# Datasets are the publisher's companion files and are not redistributed
+*.xlsx
+*.xls
+*.csv
+.ipynb_checkpoints/
